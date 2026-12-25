@@ -18,7 +18,7 @@ Kestrel Leather is a free PrestaShop 9 theme for leather goods, bag, wallet and 
 - **A dark workshop look**: Espresso pages, brass for the main action, Instrument Serif headings and a Made of row with the leather, lining, hardware and origin.
 - **AJAX add to bag**: a side bag with the initials on each line and the free-delivery bar, and category filters that stay open in the left column.
 - **Child theme of Hummingbird** (`parent: hummingbird`). No parent templates are copied, so Hummingbird and PrestaShop updates keep working.
-- **Hummingbird Theme Kit module** (`hbkit` v1.1.5): colours, fonts, corners, header and footer style as CSS variables, a top bar, and a homepage builder (banners, categories, faq, hero, image text, products, testimonials).
+- **Hummingbird Theme Kit module** (`hbkit` v1.1.6): colours, fonts, corners, header and footer style as CSS variables, a top bar, and a homepage builder (banners, categories, faq, hero, image text, products, testimonials).
 - **Page layouts you can switch in the back office**: side cart, cart page, category pages, product page and product cards, each with several picture-chosen styles. This demo uses: side cart that slides in; ruled cart page with framed summary; filters in the left column; split category header; classic product page; details in an accordion; 3 products per row; plain product cards.
 - **One-click demo import**: 23 products with sizes/colours and features, 6 categories, brands, 8 CMS pages, main menu, footer links, reassurance blocks and 8 homepage sections.
 - **10 languages** for everything: English, French, Spanish, Italian, Polish, German, Czech, Dutch, Portuguese, Russian.
@@ -26,17 +26,22 @@ Kestrel Leather is a free PrestaShop 9 theme for leather goods, bag, wallet and 
 
 ## Requirements
 
-- PrestaShop 9.2 or newer with the Hummingbird theme (installed by default)
+- PrestaShop 9.2 or newer with the Hummingbird theme (installed by default). Tested on 9.2.0 and 9.2.2
 - PHP 8.1+
 
 ## Installation
 
-1. Download the release files: `kestrel-leather-theme-v1.0.5.zip` and `hbkit-v1.1.5.zip`.
-2. **Modules > Module Manager > Upload a module**: upload `hbkit-v1.1.5.zip`.
-3. **Design > Theme & Logo > Add new theme**: upload `kestrel-leather-theme-v1.0.5.zip`, then click *Use this theme*.
+1. Download the release files: `kestrel-leather-theme-v1.0.6.zip` and `hbkit-v1.1.6.zip`.
+2. **Modules > Module Manager > Upload a module**: upload `hbkit-v1.1.6.zip`.
+3. **Design > Theme & Logo > Add new theme**: upload `kestrel-leather-theme-v1.0.6.zip`, then click *Use this theme*.
 4. **Design > Theme Kit > Demo import**: pick *Kestrel Leather*, type `IMPORT` and click *Import this demo*.
    On a fresh shop keep *Remove existing content first* checked. Orders and customers are never touched.
 5. Adjust colours, fonts and page layouts in **Theme Kit > Design**, and every homepage section in **Theme Kit > Homepage sections**.
+
+## Updating
+
+1. **Modules > Module Manager > Upload a module**: upload the new `hbkit` zip. Your homepage sections, colours, settings and texts are kept.
+2. PrestaShop does not replace a theme that is already there. Unpack `kestrel-leather-theme-v1.0.6.zip` and copy its files over `themes/kestrel-leather/` by FTP, then clear the cache in **Advanced Parameters > Performance**. Keep a copy of any file you changed yourself.
 
 ## Customising safely
 
